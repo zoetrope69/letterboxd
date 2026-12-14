@@ -1,6 +1,8 @@
 # letterboxd
 
-[![npm](https://img.shields.io/npm/v/letterboxd.svg)](https://www.npmjs.com/package/letterboxd)
+> [!CAUTION]
+> [letterboxd has been bought by new york times](https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition), so i will not be involved with it any longer. code is here for reference. i have deleted this package from npm
+
 
 get public data for letterboxd users
 
